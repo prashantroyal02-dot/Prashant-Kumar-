@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">DG CLUB AI</string>
+    <string name="brand_tagline">Enterprise Group &amp; Member Operations</string>
+    <string name="demo_mode_badge">DEMO PREVIEW • LOCAL IN-MEMORY DATA</string>
+    <string name="demo_notice_subtitle">Changes are temporary for frontend testing and not stored permanently.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_members">Members</string>
+    <string name="nav_groups">Groups</string>
+    <string name="nav_meetings">Meetings</string>
+    <string name="nav_profile">Profile</string>
+    <string name="action_logout">Sign Out</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_export_csv">Export CSV</string>
+</resources>

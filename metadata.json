@@ -1,0 +1,8 @@
+{
+  "name": "Remix DG CLUB AI",
+  "description": "Mobile-first role-based group, member, agent, and meeting management app with analytics and CSV reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
